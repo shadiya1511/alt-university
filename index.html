@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="История <span id="event2024-title">ALT University</span> имени Мухамеджана Тынышпаева: путь от 1931 года до современного университета.">
+<title><span id="event2024-title">ALT University</span> — История с 1931 года</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071522;--navy2:#0c2234;--gold:#d8b46a;--cream:#f4f0e7;--muted:#aab6c0;--white:#fff;--line:rgba(255,255,255,.13);--serif:"Playfair Display",Georgia,serif;--sans:"Manrope",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--navy);color:var(--white);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.grain{position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--gold);width:0;z-index:50}
+header{height:82px;position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:rgba(7,21,34,.76);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em;font-size:15px}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:var(--serif);font-size:20px;transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}
+nav{display:flex;gap:30px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#d5dce2}nav a{transition:color .25s}nav a:hover{color:var(--gold)}.nav-cta{border:1px solid rgba(216,180,106,.65);padding:12px 17px;color:var(--gold);font-size:10px;letter-spacing:.13em}
+.language-switch{font-size:10px;letter-spacing:.12em;color:#8e9ba5;white-space:nowrap}
+.lang-btn{border:0;background:none;color:#8e9ba5;padding:8px 3px;cursor:pointer;font:700 10px var(--sans);letter-spacing:.12em}
+.lang-btn.active,.lang-btn:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:150px 9vw 100px;isolation:isolate;overflow:hidden;background:linear-gradient(90deg,rgba(4,15,25,.97) 0%,rgba(4,15,25,.82) 43%,rgba(4,15,25,.18) 100%),linear-gradient(0deg,var(--navy),transparent 35%),url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2200&q=85') center/cover}
+.hero:after{content:"";position:absolute;right:-10vw;top:12%;width:47vw;height:47vw;border:1px solid rgba(216,180,106,.25);border-radius:50%;z-index:-1;animation:orbit 32s linear infinite}.hero:before{content:"";position:absolute;right:-2vw;top:20%;width:32vw;height:32vw;border:1px solid rgba(216,180,106,.18);border-radius:50%;z-index:-1}
+.hero-content{max-width:760px;position:relative;z-index:2}.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:10px;font-weight:700;display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";width:42px;height:1px;background:var(--gold)}
+h1{font-family:var(--serif);font-size:clamp(56px,8vw,112px);line-height:.98;font-weight:500;letter-spacing:-.045em;margin:27px 0 25px}h1 em{color:var(--gold);font-style:normal}.hero-copy{max-width:530px;color:#d2d9df;line-height:1.85;font-size:15px}.hero-actions{display:flex;gap:14px;align-items:center;margin-top:38px;flex-wrap:wrap}.btn{padding:16px 23px;display:inline-flex;align-items:center;gap:18px;font-size:10px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;transition:.3s}.btn-gold{background:var(--gold);color:#101c25}.btn-gold:hover{background:#f0d08b;transform:translateY(-4px);box-shadow:0 15px 35px #0005}.btn-outline{border:1px solid rgba(255,255,255,.4)}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-meta{position:absolute;right:6vw;bottom:50px;display:flex;gap:42px;color:#d2d9df;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.hero-meta strong{display:block;color:var(--gold);font:34px var(--serif);letter-spacing:0;margin-bottom:4px}
+.scroll-cue{position:absolute;left:6vw;bottom:48px;writing-mode:vertical-rl;font-size:9px;letter-spacing:.2em;color:#b5c0c9;display:flex;gap:14px;align-items:center}.scroll-cue:after{content:"";height:55px;width:1px;background:var(--gold);animation:scrollline 2s infinite}
+section{padding:125px 9vw;position:relative}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:62px}.kicker{color:var(--gold);font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:800}.section-title{font:clamp(38px,5vw,66px)/1.05 var(--serif);font-weight:500;letter-spacing:-.03em;margin:17px 0 0}.section-title span{color:var(--gold)}.section-intro{max-width:380px;color:#aebbc5;font-size:13px;line-height:1.9}
+.about{background:var(--cream);color:#122334}.about .section-intro{color:#52616c}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:8vw;align-items:center}.about-photo{height:540px;position:relative;background:url('https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=1200&q=85') center/cover}.about-photo:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #b28b48;z-index:0}.photo-label{position:absolute;bottom:25px;left:25px;background:var(--navy);color:white;padding:18px 22px;z-index:2;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.about-copy{font-size:14px;line-height:2;color:#43515b}.about-copy p{margin:0 0 20px}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;padding-top:28px;border-top:1px solid #c9c4b9}.stat strong{display:block;font:42px var(--serif);color:#9d783d}.stat span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#68747c}
+.timeline{background:var(--navy2);overflow:hidden}.timeline:before{content:"1931";position:absolute;right:-20px;top:70px;font:clamp(150px,28vw,390px) var(--serif);color:rgba(255,255,255,.025);pointer-events:none}
+.timeline-list{position:relative;max-width:1050px;margin:auto}.timeline-list:before{content:"";position:absolute;left:112px;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),rgba(216,180,106,.08))}
+.event{display:grid;grid-template-columns:112px 1fr;gap:55px;padding:0 0 52px;position:relative}.event:last-child{padding-bottom:0}.year{font:31px var(--serif);color:var(--gold);text-align:left;position:relative}.year:after{content:"";position:absolute;right:-7px;top:12px;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 7px rgba(216,180,106,.13)}.event-body{padding:0 0 28px;border-bottom:1px solid var(--line)}.event-body h3{font:25px var(--serif);font-weight:500;margin:0 0 12px}.event-body p{color:#aebbc5;line-height:1.8;font-size:13px;max-width:720px;margin:0}
+.mission{background:#091a29}.mission-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:9vw;align-items:center}.mission-quote{font:clamp(30px,4.5vw,58px)/1.2 var(--serif);color:#f3eee3}.mission-quote span{color:var(--gold)}.mission-text{color:#aebbc5;line-height:2;font-size:14px}.mission-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:70px;border:1px solid var(--line)}.mission-card{background:#091a29;padding:28px 26px;min-height:180px;transition:.35s}.mission-card:hover{background:#102b40;transform:translateY(-6px)}.mission-card b{font:36px var(--serif);color:var(--gold);font-weight:500}.mission-card h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:20px 0 9px}.mission-card p{font-size:11px;line-height:1.8;color:#9eacb7;margin:0}
+.directions{background:var(--cream);color:#122334}.directions .section-intro{color:#596771}.direction-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.direction{min-height:300px;padding:28px;position:relative;overflow:hidden;background:#0b2132;color:white;display:flex;flex-direction:column;justify-content:end;transition:.4s}.direction:nth-child(2){background:linear-gradient(0deg,#081724 0%,rgba(8,23,36,.1) 100%),url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80') center/cover}.direction:nth-child(1){background:linear-gradient(0deg,#081724 0%,rgba(8,23,36,.1) 100%),url('https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=900&q=80') center/cover}.direction:nth-child(3){background:linear-gradient(0deg,#081724 0%,rgba(8,23,36,.1) 100%),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80') center/cover}.direction:hover{transform:translateY(-8px)}.direction .num{position:absolute;top:25px;left:28px;color:var(--gold);font:20px var(--serif)}.direction h3{font:29px var(--serif);margin:0 0 9px}.direction p{color:#d2d9df;font-size:11px;line-height:1.7;margin:0;max-width:290px}
+.closing{padding:130px 9vw;text-align:center;background:linear-gradient(rgba(5,17,27,.84),rgba(5,17,27,.94)),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85') center/cover}.closing h2{font:clamp(42px,6vw,78px)/1.05 var(--serif);font-weight:500;margin:20px auto;max-width:850px}.closing p{color:#b7c2ca;font-size:13px;line-height:1.8;max-width:600px;margin:0 auto 32px}
+footer{padding:48px 9vw;background:#040d15;display:flex;justify-content:space-between;gap:25px;align-items:center;color:#9eabb5;font-size:10px;letter-spacing:.1em}footer .brand{color:white}footer a{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:none}.delay1{transition-delay:.12s}.delay2{transition-delay:.24s}.delay3{transition-delay:.36s}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes scrollline{0%,100%{transform:scaleY(.55);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+@media(max-width:850px){.language-switch{margin-left:auto;margin-right:14px}nav{display:none;position:absolute;top:82px;left:0;right:0;padding:25px 7vw;background:#071522;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding-left:7vw;background-position:58% center}.hero-meta{right:7vw;gap:20px}.about-grid,.mission-grid{grid-template-columns:1fr}.about-photo{height:420px;max-width:600px}.direction-grid{grid-template-columns:1fr 1fr}.direction:last-child{grid-column:span 2}.section-top{display:block}.section-intro{margin-top:22px}.mission-cards{grid-template-columns:1fr}.mission-card{min-height:auto}}
+@media(max-width:560px){header{height:72px;padding:0 6vw}.brand{font-size:12px}.brand-mark{width:32px;height:32px}.hero{min-height:850px;padding:130px 7vw 170px;background-position:62% center}.hero-meta{left:7vw;right:auto;bottom:32px;gap:24px}.hero-meta strong{font-size:27px}.scroll-cue{display:none}h1{font-size:58px}.hero-copy{font-size:13px}.section-top{margin-bottom:42px}section{padding:85px 7vw}.about-photo{height:330px}.stat-row{gap:10px}.stat strong{font-size:32px}.stat span{font-size:8px}.timeline-list:before{left:74px}.event{grid-template-columns:74px 1fr;gap:22px;padding-bottom:38px}.year{font-size:24px}.year:after{right:-7px;top:8px}.event-body h3{font-size:21px}.event-body p{font-size:12px}.direction-grid{grid-template-columns:1fr}.direction:last-child{grid-column:auto}.direction{min-height:260px}.closing{padding:90px 7vw}footer{padding:35px 7vw;align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div><div class="grain"></div>
+<header>
+  <a class="brand" href="#home"><span class="brand-mark"><span>A</span></span><span>ALT UNIVERSITY</span></a>
+  <nav id="nav"><a href="#about" id="nav-about">Об университете</a><a href="#history" id="nav-history">История</a><a href="#mission" id="nav-mission">Миссия</a><a href="#directions" id="nav-directions">Направления</a><a href="#contacts" id="nav-contacts">Контакты</a></nav>
+  <a class="nav-cta" href="https://alt.edu.kz/ru/" target="_blank" rel="noopener">Официальный сайт ↗</a>
+  <div class="language-switch" aria-label="Выбор языка">
+    <button class="lang-btn active" type="button" data-lang="ru">RU</button>
+    <span> / </span>
+    <button class="lang-btn" type="button" data-lang="kk">KZ</button>
+  </div>
+  <button class="menu" id="menu" aria-label="Открыть меню">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow reveal"><span id="event2024-title">ALT University</span> · Est. 1931</div>
+  <h1 class="reveal delay1"><span id="hero-title">История,<br><em>которая</em><br>движет вперёд.</span></h1>
+  <p class="hero-copy reveal delay2"><span id="hero-copy">Путь инженерного образования Казахстана — от первых железнодорожных специалистов до современного университета транспорта, логистики и технологий.</span></p>
+  <div class="hero-actions reveal delay3"><a class="btn btn-gold" href="#history"><span id="hero-button">Исследовать историю</span> <span>↗</span></a><a class="btn btn-outline" href="#about"><span id="hero-about">О проекте</span> <span>↓</span></a></div>
+ </div>
+ <div class="scroll-cue"><span id="scroll-cue">ПРОКРУТИТЕ ВНИЗ</span></div>
+ <div class="hero-meta"><div><strong>1931</strong><span id="meta-founded">Год основания</span></div><div><strong>90+</strong><span id="meta-years">Лет развития</span></div></div>
+</section>
+<section class="about" id="about">
+ <div class="section-top reveal"><div><div class="kicker"><span id="about-kicker">01 / Об университете</span></div><h2 class="section-title"><span id="about-title">Знания для<br><span>больших перемен.</span></span></h2></div><p class="section-intro"><span id="about-intro"><span id="event2024-title">ALT University</span> имени Мухамеджана Тынышпаева — технический университет Казахстана, история которого тесно связана с развитием транспортной отрасли страны.</span></p></div>
+ <div class="about-grid">
+  <div class="about-photo reveal"><div class="photo-label"><span id="photo-label">Алматы · Казахстан</span></div></div>
+  <div class="about-copy reveal delay1"><p><span id="about-p1">История университета начинается в 1931 году. Тогда в Алма-Ате был открыт филиал Среднеазиатского института инженеров железнодорожного транспорта. Его задачей стала подготовка специалистов для Туркестано-Сибирской железной дороги.</span></p><p><span id="about-p2">За десятилетия учебное заведение прошло путь от филиала до института, академии и современного многопрофильного университета. Менялись названия и структура, но неизменной оставалась связь образования с реальными задачами экономики и инфраструктуры Казахстана.</span></p><p><span id="about-p3">Сегодня университет ориентирован на подготовку специалистов в областях транспорта, логистики, инженерии и цифровой экономики.</span></p>
+   <div class="stat-row"><div class="stat"><strong>1931</strong><span><span id="stat-history">Начало истории</span></span></div><div class="stat"><strong>8</strong><span><span id="stat-programs">Направлений бакалавриата</span></span></div><div class="stat"><strong>20+</strong><span><span id="stat-partners">Стран партнёрства</span></span></div></div>
+  </div>
+ </div>
+</section>
+<section class="timeline" id="history">
+ <div class="section-top reveal"><div><div class="kicker"><span id="history-kicker">02 / Хронология</span></div><h2 class="section-title"><span id="history-title">Время <span>создавать</span><br>будущее.</span></h2></div><p class="section-intro"><span id="history-intro">Ключевые этапы становления университета — восемь десятилетий перемен, объединений и развития инженерного образования.</span></p></div>
+ <div class="timeline-list">
+  <article class="event reveal"><div class="year">1931</div><div class="event-body"><h3><span id="event1931-title">Начало пути</span></h3><p><span id="event1931-text">В Алма-Ате открыт филиал Среднеазиатского института инженеров железнодорожного транспорта. Подготовка специалистов велась для нужд Туркестано-Сибирской железной дороги.</span></p></div></article>
+  <article class="event reveal"><div class="year">1957</div><div class="event-body"><h3><span id="event1957-title">Новый формат обучения</span></h3><p><span id="event1957-text">Филиал преобразован в учебно-консультационный пункт — следующий этап развития инженерной подготовки в регионе.</span></p></div></article>
+  <article class="event reveal"><div class="year">1967</div><div class="event-body"><h3><span id="event1967-title">Алматинский филиал ТашИИТа</span></h3><p><span id="event1967-text">1 октября учебное подразделение реорганизовано в Алма-Атинский филиал Ташкентского института инженеров железнодорожного транспорта.</span></p></div></article>
+  <article class="event reveal"><div class="year">1976</div><div class="event-body"><h3><span id="event1976-title">Самостоятельный институт</span></h3><p><span id="event1976-text">20 мая на базе филиала создан Алма-Атинский институт инженеров железнодорожного транспорта (АлИИТ).</span></p></div></article>
+  <article class="event reveal"><div class="year">1991</div><div class="event-body"><h3><span id="event1991-title">Развитие автомобильных дорог</span></h3><p><span id="event1991-text">Создан Алма-Атинский автомобильно-дорожный институт (ААДИ), расширивший профиль подготовки инженерных кадров.</span></p></div></article>
+  <article class="event reveal"><div class="year">1996</div><div class="event-body"><h3><span id="event1996-title">Объединение и новый масштаб</span></h3><p><span id="event1996-text">АлИИТ и ААДИ объединены в Казахскую академию транспорта и коммуникаций (КазАТК).</span></p></div></article>
+  <article class="event reveal"><div class="year">2000</div><div class="event-body"><h3><span id="event2000-title">Имя Мухамеджана Тынышпаева</span></h3><p><span id="event2000-text">Академии присвоено имя первого казахского инженера путей сообщения, общественного и государственного деятеля, одного из строителей Турксиба.</span></p></div></article>
+  <article class="event reveal"><div class="year">2021</div><div class="event-body"><h3><span id="event2021-title">Академия логистики и транспорта</span></h3><p>Учебное заведение прошло государственную перерегистрацию и получило название <span id="event2021-title">Академия логистики и транспорта</span>.</p></div></article>
+  <article class="event reveal"><div class="year">2024</div><div class="event-body"><h3><span id="event2024-title">ALT University</span></h3><p><span id="event2024-text">22 апреля академия получила статус ALT Университета имени Мухамеджана Тынышпаева — новая глава в истории образовательного учреждения.</span></p></div></article>
+ </div>
+</section>
+<section class="mission" id="mission">
+ <div class="mission-grid">
+  <div class="reveal"><div class="kicker"><span id="mission-kicker">03 / Миссия</span></div><h2 class="mission-quote"><span id="mission-quote">Формировать поколение, которое <span>создаёт будущее.</span></span></h2></div>
+  <div class="mission-text reveal delay1"><p>Миссия <span id="event2024-title">ALT University</span> — формирование нового поколения инженеров, логистов и управленцев, способных модернизировать транспортную отрасль, разрабатывать инфраструктурные проекты и решать задачи устойчивого развития страны.</p><p><span id="mission-p2">Университет сочетает академическую подготовку, научную работу и взаимодействие с отраслевыми партнёрами, чтобы образование отвечало реальным вызовам времени.</span></p></div>
+ </div>
+ <div class="mission-cards">
+  <div class="mission-card reveal"><b>01</b><h3><span id="mission-card1-title">Инженерное мышление</span></h3><p><span id="mission-card1-text">Подготовка специалистов, умеющих проектировать и внедрять технические решения.</span></p></div>
+  <div class="mission-card reveal delay1"><b>02</b><h3><span id="mission-card2-title">Связь с отраслью</span></h3><p><span id="mission-card2-text">Ориентация на транспорт, логистику, строительство и инфраструктуру.</span></p></div>
+  <div class="mission-card reveal delay2"><b>03</b><h3><span id="mission-card3-title">Развитие и инновации</span></h3><p><span id="mission-card3-text"><span id="direction2-title">Цифровые технологии</span>, исследования и международное сотрудничество.</span></p></div>
+ </div>
+</section>
+<section class="directions" id="directions">
+ <div class="section-top reveal"><div><div class="kicker"><span id="directions-kicker">04 / Профиль университета</span></div><h2 class="section-title"><span id="directions-title">Технологии,<br><span>которые соединяют.</span></span></h2></div><p class="section-intro"><span id="directions-intro">Университет развивает образовательные направления, отвечающие потребностям транспортно-инфраструктурного комплекса и цифровой экономики.</span></p></div>
+ <div class="direction-grid">
+  <article class="direction reveal"><span class="num">01</span><h3><span id="direction1-title">Транспорт</span></h3><p><span id="direction1-text">Инженерные решения, транспортные системы и инфраструктура движения.</span></p></article>
+  <article class="direction reveal delay1"><span class="num">02</span><h3><span id="direction2-title">Цифровые технологии</span></h3><p><span id="direction2-text">Информационные системы, автоматизация и технологическое развитие.</span></p></article>
+  <article class="direction reveal delay2"><span class="num">03</span><h3><span id="direction3-title">Логистика и строительство</span></h3><p><span id="direction3-text">Управление потоками, проектирование и развитие инфраструктуры.</span></p></article>
+ </div>
+</section>
+<section class="closing" id="contacts">
+ <div class="kicker reveal">ALT UNIVERSITY · EST. 1931</div>
+ <h2 class="reveal delay1"><span id="closing-title">История продолжается.<br><span style="color:var(--gold)">Будущее начинается сегодня.</span></span></h2>
+ <p class="reveal delay2"><span id="closing-copy">Узнайте больше об университете, его образовательных программах и возможностях на официальном сайте.</span></p>
+ <a class="btn btn-gold reveal delay3" href="https://alt.edu.kz/ru/" target="_blank" rel="noopener"><span id="closing-button">Перейти на alt.edu.kz ↗</span></a>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark"><span>A</span></span><span>ALT UNIVERSITY</span></a><span><span id="footer-note">Учебный проект · История университета</span></span><a href="https://alt.edu.kz/ru/" target="_blank" rel="noopener">Официальный сайт ↗</a></footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'},{passive:true});
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+const translations = {
+kk: {
+"nav-about":"Университет туралы","nav-history":"Тарихы","nav-mission":"Миссиясы","nav-directions":"Бағыттар","nav-contacts":"Байланыс",
+"hero-title":"Тарих —<br><em>алға</em><br>бастайтын күш.","hero-copy":"Қазақстандағы инженерлік білімнің жолы: алғашқы теміржол мамандарынан көлік, логистика және технологиялар саласындағы заманауи университетке дейін.","hero-button":"Тарихты зерттеу","hero-about":"Жоба туралы","scroll-cue":"ТӨМЕН ЖЫЛЖЫТЫҢЫЗ","meta-founded":"Құрылған жылы","meta-years":"Даму жылдары",
+"about-kicker":"01 / Университет туралы","about-title":"Үлкен<br><span>өзгерістерге бастар білім.</span>","about-intro":"Мұхамеджан Тынышпаев атындағы ALT University — тарихы Қазақстанның көлік саласының дамуымен тығыз байланысты техникалық университет.",
+"photo-label":"Алматы · Қазақстан","about-p1":"Университет тарихы 1931 жылдан басталады. Сол жылы Алматыда Орта Азия теміржол көлігі инженерлері институтының филиалы ашылды. Оның міндеті Түркістан–Сібір теміржолы үшін мамандар даярлау болды.",
+"about-p2":"Ондаған жыл ішінде оқу орны филиалдан институтқа, академияға және заманауи көпсалалы университетке дейін дамыды. Атауы мен құрылымы өзгергенімен, білім берудің Қазақстан экономикасы мен инфрақұрылымының нақты міндеттерімен байланысы сақталды.",
+"about-p3":"Бүгінде университет көлік, логистика, инженерия және цифрлық экономика салалары бойынша мамандар даярлауға бағытталған.",
+"stat-history":"Тарихының бастауы","stat-programs":"Бакалавриат бағыттары","stat-partners":"Әріптес елдер",
+"history-kicker":"02 / Хронология","history-title":"Уақыт —<span>болашақты</span><br>құру кезеңі.","history-intro":"Университеттің қалыптасуындағы негізгі кезеңдер — инженерлік білімнің өзгеруі, бірігуі және дамуы.",
+"event1931-title":"Тарихтың басталуы","event1931-text":"Алматыда Орта Азия теміржол көлігі инженерлері институтының филиалы ашылды. Мамандар Түркістан–Сібір теміржолының қажеттілігі үшін даярланды.",
+"event1957-title":"Оқытудың жаңа форматы","event1957-text":"Филиал оқу-кеңес беру пункті болып қайта құрылды — өңірдегі инженерлік кадрлар даярлаудың келесі кезеңі.",
+"event1967-title":"Ташкент теміржол инженерлері институтының Алматы филиалы","event1967-text":"1 қазанда оқу бөлімшесі Ташкент теміржол көлігі инженерлері институтының Алматы филиалы болып қайта ұйымдастырылды.",
+"event1976-title":"Дербес институт","event1976-text":"20 мамырда филиал базасында Алматы теміржол көлігі инженерлері институты (АлИИТ) құрылды.",
+"event1991-title":"Автомобиль жолдарын дамыту","event1991-text":"Инженерлік кадрларды даярлау бағытын кеңейткен Алматы автомобиль-жол институты (ААДИ) құрылды.",
+"event1996-title":"Бірігу және жаңа ауқым","event1996-text":"АлИИТ пен ААДИ біріктіріліп, Қазақ көлік және коммуникациялар академиясы (ҚазАТК) құрылды.",
+"event2000-title":"Мұхамеджан Тынышпаев есімі","event2000-text":"Академияға алғашқы қазақ қатынас жолдары инженері, қоғам және мемлекет қайраткері, Түрксіб құрылысына қатысқан Мұхамеджан Тынышпаевтың есімі берілді.",
+"event2021-title":"Логистика және көлік академиясы","event2021-text":"Оқу орны мемлекеттік қайта тіркеуден өтіп, Логистика және көлік академиясы атауын алды.",
+"event2024-title":"ALT University","event2024-text":"22 сәуірде академия Мұхамеджан Тынышпаев атындағы ALT University мәртебесін алды — білім ордасы тарихындағы жаңа кезең.",
+"mission-kicker":"03 / Миссия","mission-quote":"Болашақты <span>жасайтын ұрпақты</span> қалыптастыру.","mission-p1":"ALT University миссиясы — көлік саласын жаңғыртуға, инфрақұрылымдық жобаларды әзірлеуге және елдің тұрақты дамуы міндеттерін шешуге қабілетті инженерлердің, логистердің және басқарушылардың жаңа буынын қалыптастыру.",
+"mission-p2":"Университет білім беру уақыт талабына сай болуы үшін академиялық дайындықты, ғылыми жұмысты және салалық серіктестермен ынтымақтастықты ұштастырады.",
+"mission-card1-title":"Инженерлік ойлау","mission-card1-text":"Техникалық шешімдерді жобалап, іске асыра алатын мамандар даярлау.",
+"mission-card2-title":"Саламен байланыс","mission-card2-text":"Көлікке, логистикаға, құрылысқа және инфрақұрылымға бағдарлану.",
+"mission-card3-title":"Даму және инновациялар","mission-card3-text":"Цифрлық технологиялар, зерттеулер және халықаралық ынтымақтастық.",
+"directions-kicker":"04 / Университет бейіні","directions-title":"Біріктіретін<br><span>технологиялар.</span>","directions-intro":"Университет көлік-инфрақұрылым кешені мен цифрлық экономиканың қажеттіліктеріне сай білім беру бағыттарын дамытады.",
+"direction1-title":"Көлік","direction1-text":"Инженерлік шешімдер, көлік жүйелері және қозғалыс инфрақұрылымы.",
+"direction2-title":"Цифрлық технологиялар","direction2-text":"Ақпараттық жүйелер, автоматтандыру және технологиялық даму.",
+"direction3-title":"Логистика және құрылыс","direction3-text":"Ағындарды басқару, жобалау және инфрақұрылымды дамыту.",
+"closing-title":"Тарих жалғасуда.<br><span style=\"color:var(--gold)\">Болашақ бүгін басталады.</span>","closing-copy":"Университет, оның білім беру бағдарламалары мен мүмкіндіктері туралы ресми сайттан көбірек біліңіз.",
+"closing-button":"alt.edu.kz сайтына өту ↗","footer-note":"Оқу жобасы · Университет тарихы"
+}
+};
+function setLanguage(lang){
+  document.documentElement.lang = lang === 'kk' ? 'kk' : 'ru';
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+  const dict = translations[lang];
+  if(dict) Object.entries(dict).forEach(([id,value])=>{const el=document.getElementById(id);if(el)el.innerHTML=value;});
+  const ru = document.querySelector('.nav-cta');
+  if(ru) ru.textContent = lang==='kk' ? 'Ресми сайт ↗' : 'Официальный сайт ↗';
+  const footerLink=document.querySelector('footer > a:last-child');
+  if(footerLink) footerLink.textContent = lang==='kk' ? 'Ресми сайт ↗' : 'Официальный сайт ↗';
+  try{localStorage.setItem('alt-site-language',lang)}catch(e){}
+}
+document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
+try{setLanguage(localStorage.getItem('alt-site-language')||'ru')}catch(e){setLanguage('ru')}
+
+</script>
+</body>
+</html>
